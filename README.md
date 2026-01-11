@@ -1,2 +1,8 @@
 # sharpen-your-english-mvp
 Tutor-first EdTech MVP redesigning the online language learning workflow. Built from real tutor experience, focused on better matching, onboarding and sustainable teaching.
+This MVP rethinks how online language platforms works for both tutors and students. Most existing platforms prioritise growth and volume, creating poor matches, unclear expectations, unpaid labour, and burnout - especially for tutors. This project redesigns the workflow from the ground up to solve those problems at a system level.
+The MVP focuses on: Structured tutor and student onboarding, Profile based matching by level and learning goals, Clear opt-in connections (not open booking chaos), Up-front payment and transparent balances, Reducing friction, admin, and emotional labour for tutors. 
+The long term vision is a white label, Shopify-style education platform that schools and independant tutors can license to run their own branded learning businesses.
+Project Status: UX flows and core workflows designed, High Fidelity tutor side screens completed, Student side in wireframes / partial flows, Walkthrough videos available, Seeking a technical co-founder to build the MVP.
+About the founder: This project is designed by a systems focused founder with direct experience as an online language tutor. The product decisions are informed by live experience inside existing platforms, combined with systems thinking, UX design, and operational workflow design - not just an idea.
+I'm looking to colloborate with a technical co-founder who cares about building humane, sustainable education infrastructure. 
